@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedido id="PED-001" fecha="2025-11-10">    
+    <cliente>
+        <nombre>Empresa Ejemplo S.L</nombre>
+        <nif>B12345678</nif>
+    </cliente>
+    <lineas>
+        <linea>
+            <codigo>A100</codigo>
+            <descripcion>Teclado</descripcion>
+            <cantidad>2</cantidad>
+            <precioUnitario>25.50</precioUnitario>
+        </linea>
+        <linea>
+            <codigo>B200</codigo>
+            <descripcion>Ratón</descripcion>
+            <cantidad>1</cantidad>
+            <precioUnitario>12.99</precioUnitario>
+        </linea>
+    </lineas>
+    <total>63.99</total>
+</pedido>
