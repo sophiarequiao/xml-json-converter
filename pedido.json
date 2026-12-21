@@ -1,12 +1,16 @@
 {
     "id": "PED-001",
-    "nif": "B1234567",
+    "fecha": "2025-11-10",
+    "cliente": {
+        "nombre": "Empresa Ejemplo S.L.",
+        "nif": "B12345678"
+    },
     "lineas":[
         {
             "codigo": "A100",
             "descripcion": "Teclado",
             "cantidad": 2,
-            "precioUnitario": 25.50
+            "precioUnitario": "25.50"
         },
         {
             "codigo": "B200",
