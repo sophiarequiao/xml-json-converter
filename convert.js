@@ -28,5 +28,5 @@ const resultado = {
     total: Number(pedido.total),
 };
 
-fs.writeFileSync("pedido-convetido.json", JSON.stringify(resultado,null,2));
+fs.writeFileSync("pedido-convertido.json", JSON.stringify(resultado,null,2));
 console.log("Conversion completed")
