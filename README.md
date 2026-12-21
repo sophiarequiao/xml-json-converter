@@ -15,7 +15,6 @@ A small and basic project that models a purchase order in several data formats a
 | `pedido.xml` | Sample purchase order in XML |
 | `pedido.xsd` | XML Schema that validates `pedido.xml` |
 | `pedido-csv.xsl` | XSLT stylesheet that converts the order to CSV |
-| `pedido.json` | The same order in JSON |
 | `pedido.schema.json` | JSON Schema that validates the order JSON |
 | `validate.py` | Python script that validates a JSON file against the schema |
 | `convert.js` | Node.js script that converts XML into JSON |
