@@ -1,0 +1,19 @@
+{
+    "id": "PED-001",
+    "nif": "B1234567",
+    "lineas":[
+        {
+            "codigo": "A100",
+            "descripcion": "Teclado",
+            "cantidad": 2,
+            "precioUnitario": 25.50
+        },
+        {
+            "codigo": "B200",
+            "descripcion": "Ratón",
+            "cantidad": 1,
+            "precioUnitario": 12.99
+        }
+    ],
+    "total": 63.99 
+}
