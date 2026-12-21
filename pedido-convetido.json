@@ -1,0 +1,23 @@
+{
+  "id": "PED-001",
+  "fecha": "2025-11-10",
+  "cliente": {
+    "nombre": "Empresa Ejemplo S.L",
+    "nif": "B12345678"
+  },
+  "lineas": [
+    {
+      "codigo": "A100",
+      "descripcion": "Teclado",
+      "cantidad": 2,
+      "precioUnitario": 2
+    },
+    {
+      "codigo": "B200",
+      "descripcion": "Ratón",
+      "cantidad": 1,
+      "precioUnitario": 1
+    }
+  ],
+  "total": 63.99
+}
